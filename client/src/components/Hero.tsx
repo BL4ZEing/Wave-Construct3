@@ -33,7 +33,7 @@ export function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
             </span>
-            Accepting New Projects for 2025
+            Accepting New Projects for 2026
           </div>
 
           <h1 className="text-5xl md:text-7xl font-bold font-display tracking-tight text-white leading-tight">
